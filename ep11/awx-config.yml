@@ -10,7 +10,7 @@
   connection: local
   gather_facts: false
   vars:
-    org: Homelab
+    org: HomeLab
     node2: 192.168.100.103
   tasks:
     - name: Project from GitHub
